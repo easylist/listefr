@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! Checksum: Pi9jZNmEvUyakcAJpL9kIQ
-! Version: 20261202003956
+! Checksum: qbLvyl7CXURro1oun8Yyuw
+! Version: 20261210041128
 ! Title: Liste FR
 ! Expires: 1 days
 ! Description: Filtres publicitaires francophones complémentaires à EasyList
@@ -10166,7 +10166,7 @@ $stylesheet,third-party,domain=1fichier.com|7-up.net|9xupload.me|allviid.xyz|dai
 ||papvacances.fr/images/*-partenaire-
 ||papystreaming.*/bn-cs.gif
 ||parlonspiscine.com/pubs/
-||partenaire.leparticulier.fr^
+||partenaire.leparticulier.fr^$third-party
 ||partners.challenges.fr^
 ||passback.free.fr/console/html/pub.html
 ||passeportsante.net^*/controls/pub/
